@@ -22,7 +22,7 @@ export const Header = () => {
             <a href="/shop" className="text-foreground hover:text-primary transition-colors font-medium">
               Shop
             </a>
-            <a href="#" className="text-foreground hover:text-primary transition-colors font-medium">
+            <a href="/about" className="text-foreground hover:text-primary transition-colors font-medium">
               About
             </a>
             <a href="#" className="text-foreground hover:text-primary transition-colors font-medium">
