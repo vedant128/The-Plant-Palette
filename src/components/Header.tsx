@@ -16,10 +16,10 @@ export const Header = () => {
 
           {/* Navigation */}
           <nav className="hidden md:flex items-center space-x-8">
-            <a href="#" className="text-foreground hover:text-primary transition-colors font-medium">
+            <a href="/" className="text-foreground hover:text-primary transition-colors font-medium">
               Home
             </a>
-            <a href="#" className="text-foreground hover:text-primary transition-colors font-medium">
+            <a href="/shop" className="text-foreground hover:text-primary transition-colors font-medium">
               Shop
             </a>
             <a href="#" className="text-foreground hover:text-primary transition-colors font-medium">

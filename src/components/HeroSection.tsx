@@ -25,7 +25,7 @@ export const HeroSection = () => {
           at Your Fingertips
         </h1>
         
-        <Button variant="hero" size="lg" className="mt-8">
+        <Button variant="hero" size="lg" className="mt-8" onClick={() => window.location.href = '/shop'}>
           Shop Now
         </Button>
       </div>
